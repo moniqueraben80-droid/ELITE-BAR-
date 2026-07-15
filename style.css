@@ -2,8 +2,6 @@
    ELITE BAR - STYLE.CSS
 =========================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
-
 *{
     margin:0;
     padding:0;
@@ -43,16 +41,26 @@ header{
     letter-spacing:2px;
 }
 
+nav{
+    display:flex;
+    align-items:center;
+}
+
 nav a{
     color:white;
     text-decoration:none;
     margin-left:30px;
     transition:.3s;
     font-weight:500;
+    outline:none;
 }
 
-nav a:hover{
+nav a:hover,
+nav a:focus{
     color:#d4af37;
+    outline:2px solid #d4af37;
+    outline-offset:4px;
+    border-radius:4px;
 }
 
 /* HERO */
@@ -94,11 +102,17 @@ nav a:hover{
     border-radius:40px;
     font-weight:bold;
     transition:.3s;
+    border:2px solid #d4af37;
+    cursor:pointer;
+    outline:none;
 }
 
-.btn:hover{
+.btn:hover,
+.btn:focus{
     background:white;
     transform:scale(1.05);
+    outline:2px solid white;
+    outline-offset:2px;
 }
 
 /* SECTION */
@@ -128,11 +142,80 @@ section{
     padding:30px;
     text-align:center;
     transition:.3s;
+    border:2px solid transparent;
 }
 
-.card:hover{
+.card:hover,
+.card:focus{
     transform:translateY(-10px);
     border:2px solid #d4af37;
+    outline:none;
+}
+
+/* FORM STYLES */
+
+form{
+    max-width:600px;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:15px;
+}
+
+label{
+    font-weight:600;
+    color:#d4af37;
+    text-align:left;
+}
+
+input,
+textarea,
+select{
+    background:#111;
+    color:#fff;
+    border:2px solid #333;
+    border-radius:8px;
+    padding:12px 15px;
+    font-family:'Poppins',sans-serif;
+    font-size:16px;
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    border-color:#d4af37;
+    box-shadow:0 0 10px rgba(212,175,55,0.3);
+}
+
+textarea{
+    resize:vertical;
+    min-height:120px;
+}
+
+button[type="submit"]{
+    background:#d4af37;
+    color:#111;
+    border:none;
+    padding:15px 40px;
+    border-radius:40px;
+    font-weight:bold;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:15px;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus{
+    background:white;
+    transform:scale(1.05);
+    outline:2px solid white;
+    outline-offset:2px;
 }
 
 /* FOOTER */
@@ -152,21 +235,54 @@ footer p{
     margin-top:10px;
 }
 
+/* TABLET */
+
+@media(max-width:1024px){
+
+section{
+    padding:70px 8%;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+}
+
 /* MOBILE */
 
 @media(max-width:768px){
 
 header{
     flex-direction:column;
+    padding:15px 5%;
+}
+
+.logo{
+    font-size:24px;
 }
 
 nav{
+    flex-wrap:wrap;
     margin-top:15px;
+    justify-content:center;
 }
 
 nav a{
-    margin:10px;
-    display:inline-block;
+    margin:8px 10px;
+    font-size:14px;
+}
+
+section{
+    padding:60px 5%;
+}
+
+.section-title{
+    font-size:28px;
+}
+
+.hero{
+    height:80vh;
 }
 
 .hero h1{
@@ -175,6 +291,56 @@ nav a{
 
 .hero p{
     font-size:18px;
+}
+
+.btn{
+    padding:12px 30px;
+    font-size:14px;
+}
+
+form{
+    padding:20px;
+    margin:30px 0;
+}
+
+.cards{
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+}
+
+/* SMALL MOBILE */
+
+@media(max-width:480px){
+
+.logo{
+    font-size:20px;
+}
+
+nav a{
+    margin:6px 8px;
+    font-size:12px;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.section-title{
+    font-size:22px;
+}
+
+.card{
+    padding:20px;
+}
+
+form{
+    padding:15px;
 }
 
 }
