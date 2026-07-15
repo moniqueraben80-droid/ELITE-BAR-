@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | Elite Bar</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.admin{
+    padding:140px 10% 80px;
+}
+
+.admin h2{
+    text-align:center;
+    color:#d4af37;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.dashboard{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.box{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.box:hover{
+    transform:translateY(-10px);
+    border:2px solid #d4af37;
+}
+
+.box h3{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.box p{
+    color:#ccc;
+    margin-bottom:20px;
+}
+
+.box button{
+    background:#d4af37;
+    color:#111;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.box button:hover{
+    background:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">ELITE BAR</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="gallery.html">Gallery</a>
+<a href="reservations.html">Reservations</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="admin">
+
+<h2>Admin Dashboard</h2>
+
+<div class="dashboard">
+
+<div class="box">
+<h3>Manage Menu</h3>
+<p>Add, edit or remove food and drinks.</p>
+<button>Manage</button>
+</div>
+
+<div class="box">
+<h3>Reservations</h3>
+<p>View customer bookings.</p>
+<button>View</button>
+</div>
+
+<div class="box">
+<h3>Gallery</h3>
+<p>Update restaurant photos.</p>
+<button>Update</button>
+</div>
+
+<div class="box">
+<h3>Messages</h3>
+<p>Read customer enquiries.</p>
+<button>Open</button>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Elite Bar</h2>
+
+<p>Where Every Night Becomes A Celebration</p>
+
+<p>© 2026 Elite Bar. All Rights Reserved.</p>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

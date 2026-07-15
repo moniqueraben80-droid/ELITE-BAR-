@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Elite Bar</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.contact{
+    padding:140px 10% 80px;
+    max-width:900px;
+    margin:auto;
+}
+
+.contact h2{
+    text-align:center;
+    color:#d4af37;
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.contact p{
+    text-align:center;
+    color:#ccc;
+    margin-bottom:40px;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.contact-form button{
+    background:#d4af37;
+    color:#111;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:white;
+}
+
+.info{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:15px;
+}
+
+.info h3{
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.info p{
+    text-align:left;
+    margin:15px 0;
+}
+
+@media(max-width:768px){
+
+.contact-container{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">ELITE BAR</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="gallery.html">Gallery</a>
+<a href="reservations.html">Reservations</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<p>We'd love to hear from you. Send us a message or visit us today.</p>
+
+<div class="contact-container">
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<input type="text" placeholder="Subject">
+
+<textarea rows="6" placeholder="Write your message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+<div class="info">
+
+<h3>Elite Bar</h3>
+
+<p>📍 No 2 computer science, ogwash</p>
+
+<p>📞 +1 (555) 123-4567</p>
+
+<p>✉ info@elitebar.com</p>
+
+<p>🕙 Monday - Thursday: 10 AM - 11 PM</p>
+
+<p>🕛 Friday - Sunday: 10 AM - 2 AM</p>
+
+<p>🌐 www.elitebar.com</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Elite Bar</h2>
+
+<p>Where Every Night Becomes A Celebration</p>
+
+<p>© 2026 Elite Bar. All Rights Reserved.</p>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
